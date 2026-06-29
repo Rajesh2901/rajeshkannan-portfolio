@@ -1,0 +1,6 @@
+# Local dev server files
+server.py
+
+# OS generated files
+.DS_Store
+Thumbs.db
